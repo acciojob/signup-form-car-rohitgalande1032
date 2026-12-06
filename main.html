@@ -1,16 +1,46 @@
 <!DOCTYPE html>
-
-<html>
-
+<html lang="en">
 <head>
-	<link rel="stylesheet" href="styles.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up Form</title>
 </head>
-
 <body>
-	<!-- the entire body must be written by student -->
-    <script type="text/javascript" src="./script.js">
-</script>
+    <form action="" method="post">
+        <label for="name">Name:</label>
+        <input type="text" name="" id="name" required placeholder="Name">
 
+        <label for="email">Email:</label>
+        <input type="email" id="email" required placeholder="Email">
+
+        <label for="gender">Gender</label>
+        <input type="radio" id="gender_m" name="gender">Male
+        <input type="radio" id="gender_f" name="gender">Female
+
+        <label for="cars">Car Brands</label>
+        <select name="" id="cars" required placeholder="--please choose an option--">
+            <option value="">BMW</option>
+            <option value="">Mercedes</option>
+            <option value="">Audi</option>
+        </select>
+
+        <label for="age">Age</label>
+        <input type="number" required id="age" placeholder="age">
+
+        <label for="dob">DOB</label>
+        <input type="date" name="" id="dob" required>
+
+        <label for="tel">phone number</label>
+        <input type="number" name="" id="tel">
+
+        <label for="password">password</label>
+        <input type="password" name="" id="password" placeholder="password" required>
+
+        <label for="tos">I agree to the TOS</label>
+        <input type="checkbox" id="tos" required>
+
+        <label for="submit">Submit</label>
+        <input type="button" id="submit">
+    </form>
 </body>
-
 </html>
